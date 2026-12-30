@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "treasury-futures-ctd-basis-engine"
+version = "1.0.0"
+description = "Zero-dependency Treasury/Bund Bond Futures Conversion Factor, CTD, Implied Repo & Hedge Ratio engine with local LM Studio brief"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Kai Teng"}]
+dependencies = []
+
+[project.scripts]
+treasury-futures-ctd-basis-engine = "ctd_basis.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
